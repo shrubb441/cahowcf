@@ -1,0 +1,27 @@
+name: Package CAHOW
+
+on:
+  push:
+    branches: [ main ]
+  workflow_dispatch: {}
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Package theme
+        run: bash scripts/package-wp-theme.sh
+      - name: Package plugin
+        run: bash scripts/package-wp-plugin.sh
+      - name: Package bundle
+        run: bash scripts/package-bundle.sh
+      - name: Upload artifacts
+        uses: actions/upload-artifact@v4
+        with:
+          name: cahow-artifacts
+          path: |
+            dist/cahow-theme.zip
+            dist/cahow-wp-plugin.zip
+            dist/cahow-bundle.zip
+

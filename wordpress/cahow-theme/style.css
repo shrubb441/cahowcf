@@ -1,0 +1,46 @@
+/*
+Theme Name: CAHOW Theme
+Theme URI: https://cahow.example
+Author: CAHOW
+Author URI: https://cahow.example
+Description: Lightweight CAHOW starter theme with brand styling and Elementor-friendly templates.
+Version: 0.1.0
+License: MIT
+Text Domain: cahow-theme
+*/
+
+:root {
+  --primary: #07003f;
+  --secondary: #daa520;
+  --accent: #6c7880;
+  --background: #ffffff;
+  --foreground: #07003f;
+  --muted: #f5f5f5;
+  --border: #e5e7eb;
+}
+
+html, body { margin: 0; padding: 0; }
+body { font: 16px/1.6 system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, "Helvetica Neue", Arial, "Noto Sans", "Apple Color Emoji", "Segoe UI Emoji"; color: var(--foreground); background: var(--background); }
+a { color: var(--primary); text-decoration: none; }
+a:hover { text-decoration: underline; }
+
+.site-header { position: sticky; top: 0; z-index: 50; background: var(--primary); color: #fff; border-bottom: 1px solid rgba(255,255,255,0.08); }
+.site-header .inner { max-width: 1200px; margin: 0 auto; padding: 12px 16px; display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+.site-brand { display: flex; align-items: center; gap: 10px; color: #fff; font-weight: 700; letter-spacing: .2px; }
+.site-nav a { color: #fff; margin-left: 18px; opacity: .9; }
+.site-nav a:hover { opacity: 1; }
+
+.site-footer { border-top: 1px solid var(--border); background: #fff; margin-top: 40px; }
+.site-footer .inner { max-width: 1200px; margin: 0 auto; padding: 24px 16px; color: #374151; font-size: 14px; display: flex; align-items: center; justify-content: space-between; }
+
+.site-main { max-width: 1200px; margin: 0 auto; padding: 24px 16px; }
+.entry-content { max-width: 100%; }
+
+/* Basic WordPress content spacing */
+h1, h2, h3, h4, h5 { color: var(--primary); margin: 0 0 .5em; }
+p { margin: 0 0 1em; }
+ul { margin: 0 0 1em 1.2em; }
+
+/* Make Elementor containers blend with theme */
+.elementor-section.elementor-section-boxed > .elementor-container { max-width: 1200px; }
+
